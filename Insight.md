@@ -1,10 +1,8 @@
-# Insight
-
-## Requirements
+# Requirements
 - NEETCOINd
 - Node.js v0.10.48
 
-## Getting Started
+# Getting Started
 ```bash
 export WORK=$(pwd)
 
